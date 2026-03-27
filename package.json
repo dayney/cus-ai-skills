@@ -12,8 +12,7 @@
     "build": "node build.js",
     "install-skills": "node install.js",
     "uninstall-skills": "node uninstall.js",
-    "setup": "npm run build && npm run install-skills",
-    "postinstall": "npm run build && npm run install-skills"
+    "setup": "npm run build && npm run install-skills"
   },
   "repository": {
     "type": "git",
