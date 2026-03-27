@@ -1,0 +1,24 @@
+{
+  "name": "cus-ai-skills",
+  "version": "0.0.1",
+  "author": "krui",
+  "email": "krui0728@gmail.com",
+  "description": "跨 IDE 的 AI Skill 集合，支持 Claude Code、Antigravity、Cursor",
+  "main": "cli.js",
+  "bin": {
+    "cus-ai-skills": "./cli.js"
+  },
+  "scripts": {
+    "build": "node build.js",
+    "install-skills": "node install.js",
+    "uninstall-skills": "node uninstall.js",
+    "setup": "npm run build && npm run install-skills",
+    "postinstall": "npm run build && npm run install-skills"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/dayney/cus-ai-skills.git"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/dayney/cus-ai-skills#readme"
+}
